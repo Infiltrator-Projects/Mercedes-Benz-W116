@@ -2,7 +2,7 @@
 
 **Workers & Resources: Soviet Republic** · 9 vehicles · 1972–1980
 
-![Mercedes-Benz W116](previewimage.png)
+![Mercedes-Benz 280 SE game model](production/views/280-SE-Game.png)
 
 ## History
 
@@ -41,3 +41,5 @@ Select a vehicle name to see its in-game settings.
 ## Project files
 
 [Source](production/src/) · [Model and paint masters](production/masters/) · [Textures](textures/) · [Sounds](sounds/) · [Workshop settings](workshopconfig.ini)
+
+[280 SE studio render](production/views/280-SE-Studio.png) · [Editable Blender scene](production/Blender/W116-280-SE.blend) · [280 SE views](production/views/280-SE-Blue.jpg)

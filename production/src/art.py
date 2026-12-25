@@ -1,6 +1,6 @@
 """HAL • Procedural automotive finishes, 25 December 2026.
 Draw geometry in game texels. The second pass encodes gloss and tooling depth
-in independent channels. No pictures, samples, installed fonts or network input.
+in independent channels. Window projections are generated from the local 3D cabin.
 """
 import design as D
 from math import sin,cos,tau
@@ -20,7 +20,7 @@ def draw(index,control=False):
     swatch=spec['paints'][str(index)] if passenger else {}
     paint=swatch['rgb'] if passenger else ('bb3032' if pack=='O305' else D.colours[index])
     role=swatch.get('service',0)
-    buf=['<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="4096" viewBox="0 0 1024 1024">','<defs>']
+    buf=['<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4096" height="4096" viewBox="0 0 1024 1024">','<defs>']
     emit=buf.append
     def ramp(key,inks,axis='y'):
         radial=axis=='r'
@@ -30,19 +30,25 @@ def draw(index,control=False):
         stops=inks.split()
         for i,c in enumerate(stops):emit(f'<stop offset="{i/(len(stops)-1):.5f}" stop-color="#{c}"/>')
         emit(f'</{kind}>')
-    ramp('coat',' '.join(mix(paint,x) for x in (.71,1,1.12,1.04,1.18,1.02,.95,.88,.72,.57)))
-    ramp('deck',' '.join(mix(paint,x) for x in (.72,1.03,1.09,1.02,1.02,1.11,.71)),'x')
+    ramp('coat',' '.join(mix(paint,x) for x in (.81,.94,1.05,1.01,1.10,1,.96,.91,.84,.69)))
+    ramp('deck',' '.join(mix(paint,x) for x in (.82,1.02,1.08,1.04,1.04,1.10,.82)),'x')
     ramp('nickel','63532f ffe6a0 e6bd60 fff6cb 9d6a20 583b12 f4d383 a27439' if vintage else '485563 b4c1c3 f7fcff d3e1e7 74818c 303842 1d2832 8e9da2 dfe6e2 a1aaaa')
     ramp('glass','162127 394e5e 6e8b99 94abb4 516874 314755 233740 18262e 101b22','d')
     ramp('rubber','10131a 292b30 393b3d 191b1d 101112 25272a 18191b','r')
     ramp('lens','fffef0 e8ece5 98b1bf 526977 d1d9d9 f5f9ff 717979 1a2024','r')
     ramp('stop','5d1215 b4201d f85c4a b30d0b 710d12 e52622 5f1010')
-    ramp('amber','a34113 ffa629 fff7b2 fb850e a93805')
+    ramp('amber','9c350a ee6d21 ff973b f27321 a13308')
     ramp('blue','121d69 123bd6 47bcff 2758fd 09238d')
     ramp('ivory','c5b99d f8f3dc fff7df f1e6ce d4c4ab')
     ramp('hide','361b10 8e4e31 b57350 6d3927 3b1e19')
     ramp('ash','593824 96613e b78253 805136 69402b')
     ramp('iron','242d32 56626b 242b31 15191d 3b4248')
+    ramp('bulb','f7fcf7 e6e6d6 aabaaf a8b8b4 859597 72848b 485865 9ba8a2','r')
+    ramp('optic','56626a 9ca8a6 d0d3c8 eeece1 929e9e 526169 c6cfcc eff1e9 b8c0be 636d70')
+    ramp('smoke','162126 33444a 6d8589 778e8b 566b6c 364c50 233236 101c21')
+    ramp('leather','948d7d 655f51 4e493f 595249 343734')
+    ramp('glaze','263b44 60828a b1d0d6 88aaad 26414c 1f3236','d')
+    ramp('body',' '.join(mix(paint,x) for x in (.95,.96,1,1,1.04,1.13,1.17,1.02,1,.98,1.06,1.13,1.04,.95,.88,.82,.69,.55)))
     emit('</defs>')
     # Specular response and relief are independent of body colour and painted highlights.
     materials={'nickel':(225,155),'glass':(193,108),'rubber':(21,111),'lens':(199,154),'stop':(157,146),'amber':(149,148),'blue':(175,153),'hide':(51,126),'ash':(45,134),'iron':(67,117),'cut':(15,72),'edge':(164,164),'seat':(174,108),'cloth':(19,120)}
@@ -155,6 +161,78 @@ def draw(index,control=False):
                 line(f'{i} 0V{h}','331b16',1.6,.76,'cut')
                 line(f'{i+2} 0V{h}','f7c08e',1,.52,'edge')
             for j in (7,h-7):box(0,j,w,1.1,'edbc86',0,.7,'edge')
+    def sedan_glass(n):
+        box(-1,-1,w+2,h+2,'1b2a31',m='glass')
+        if not control:
+            data=windows[index>=16][n]
+            emit(f'<image width="{w}" height="{h}" xlink:href="data:image/png;base64,{data}"/>')
+            if n=='rear':
+                for y in range(15,h-8,8):box(0,y,w,.55,'805325',0,.56,'glass')
+    def saloon_parts(n):
+        if n in ('sideR','sideL','wind','rear'):sedan_glass(n)
+        elif n in ('left','right'):
+            box(-1,0,w+2,h,'body',0,1,'paint')
+            for y,c,o in [(80,'eaf6ff',.31),(81,'091c22',.16),(116,'15181b',.27),(150,'eaf6ff',.18)]:
+                box(-1,y,w+2,.95,c,0,o,'paint')
+            for y in [132,138]:
+                box(0,y,w,.75,'25313a',0,.035,'paint')
+        elif n=='lamps':
+            box(0,0,w,h,'141b1e',2,m='cut')
+            box(3,3,w-6,h-6,'nickel',2)
+            for a,b in [(5,56),(63,101)]:
+                box(a,5,b,h-10,'optic',4,m='lens')
+                box(a+3,8,b-6,h-16,'optic',7,.98,'lens')
+                disc(a+b*.5,h*.51,min(b*.41,h*.395),'bulb','lens')
+                box(a+1,5,b-2,h-10,'optic',1,.62,'lens')
+                box(a+1,6,b-2,h-12,'lens',3,.38,'lens')
+                box(a+6,h*.56,b-12,4,'f8ffff',2,.67,'lens')
+            for j in range(6,w-4,3):box(j,3,1,h-6,'dff6ff',0,.45,'lens')
+            for j in range(10,h-4,11):box(4,j,w-8,.8,'313d46',0,.38,'cut')
+            box(3,4,w-6,3,'f2f7ed',1,.78,'edge')
+        elif n=='guard':
+            box(0,0,w,h,'amber')
+            for i in range(1,w,4):box(i,1,1,h-2,'842607',0,.34,'cut')
+            for j in range(2,h,7):box(0,j,w,1.3,'5d1e03',0,.51,'cut')
+        elif n in ('lampL','lampR'):
+            box(0,0,w,h,'stop')
+            box(0,0,.139*w,h,'optic',1,m='lens')
+            box(.62*w,0,.38*w,h,'amber')
+            for j in range(3,w,4):box(j,0,.9,h,'36161a',0,.19,'cut')
+            for j in range(0,h,12):
+                box(0,j,w,1.5,'220f13',0,.52,'cut')
+                box(0,j+3,w,.9,'fff2d4',0,.64,'edge')
+        elif n=='hub':
+            x=w/2;y=h/2;r=min(x,y)
+            for a,c in [(1,'rubber'),(.967,'191c20'),(.932,'rubber'),(.762,'242528'),(.722,'rubber'),(.657,'101519'),(.624,'nickel'),(.585,'141619'),(.562,'nickel')]:
+                disc(x,y,r*a,c,'rubber' if a>.63 else None)
+            for j in range(64):
+                a=tau*j/64
+                disc(x+.856*r*cos(a),y+.856*r*sin(a),.78,'46474a','rubber')
+            for i in range(14):
+                emit(f'<g transform="translate({x} {y}) rotate({360*i/14})">')
+                box(-4,-.546*r,8,7,'161a1c',2,m='cut')
+                box(-3,-.47*r,6,1,'fafbfa',1,m='edge')
+                emit('</g>')
+            disc(x,y,.45*r,'nickel');disc(x,y,.41*r,'deck')
+            disc(x,y,.249*r,'nickel');disc(x,y,.228*r,'deck')
+
+            for j in range(3):
+                emit(f'<g transform="translate({x} {y}) rotate({120*j})"><path fill="{ink("nickel",None)}" d="M0 -20L1.6 0L0 2L-1.6 0Z"/></g>')
+        elif n=='grille':
+            box(0,0,w,h,'10171a',2,m='cut')
+            for i in range(5,w-3,5):box(i,4,1,h-8,'485258',0,.91,'iron')
+            for i in range(4,h-2,5):box(3,i,w-6,1.05,'819094',0,.7,'iron')
+            for i in (2,h-4):box(0,i,w,2,'nickel')
+            for i in (2,w-4,w/2):box(i,0,2,h,'nickel')
+            for j in (20,44,68,92):box(4,j,w-8,1.7,'e2e8e8',0,.94,'edge')
+            box(0,0,4,h,'nickel');box(w-4,0,4,h,'nickel')
+        elif n=='plate':
+            box(0,0,w,h,'161e23',2,m='cut')
+            box(2,2,w-4,h-4,'e5e2d5',2,m='edge')
+            text('S MB 116',8,9,w-16,h-18,'131b20')
+            disc(25,15,4,'909e87','iron');disc(25,27,4,'786753','iron')
+        elif n=='cowl':
+            for j in range(6,w-5,5):box(j,3,2,h-6,'101114',1,m='cut')
     def car(n):
         if n in ('left','right'):
             for u in (.387,.736,.836):
@@ -289,7 +367,8 @@ def draw(index,control=False):
             for i in range(1,5):box(w*i/5-1,0,2,h,'0e0f10',m='cut')
             for j in range(1,h-5,8):
                 for i in range(5):line(f'{i*w/5} {j}l{w/5-1} {4 if i<3 else -3}','111315',1.7,1,'cut')
-        if passenger:car(n)
+        if series==116:saloon_parts(n)
+        elif passenger:car(n)
         else:
             if coach:bus(n)
             commercial(n)

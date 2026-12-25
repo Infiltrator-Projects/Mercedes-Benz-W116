@@ -28,6 +28,13 @@ def maps(work=None):
     folder=Path('masters' if solo else 'production/masters')
     folder.mkdir(parents=True,exist_ok=True)
     Path('textures').mkdir(exist_ok=True)
+    import cabin
+    sp.run(['g++','-O3','-std=c++17',str(Path(__file__).with_name('bake.cpp')),'-o',str(work/'bake')],check=True)
+    art.windows={i:dict(cabin.generate(work/'bake',i*.10)) for i in (0,1)}
+    for i,name in enumerate(['SE','SEL']):
+        dest=folder/('Cabin-'+name)
+        dest.mkdir(exist_ok=True)
+        cabin.obj(dest,i*.10)
     indices=[0] if solo else sorted(set(i for v in V.values() for i in v['paint']))
     def encode(tag,data,res,keep=False):
         if keep:Image.fromarray(data).save(folder/(tag+'.png'),compress_level=4)

@@ -6,8 +6,8 @@
   "brand": "MB",
   "mark": "W116",
   "title": "Mercedes-Benz W116",
-  "note": "Mercedes-Benz W116 covers 9 configurations with in-game availability spanning 1972–1980. Individual variants retain their own years, power, speed, weight and capacity.",
-  "description": "Mercedes-Benz W116 covers 9 configurations with in-game availability spanning 1972–1980. Individual variants retain their own years, power, speed, weight and capacity.",
+  "note": "Mercedes-Benz W116 covers 9 configurations with in-game availability spanning 1972\u20131980. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W116 covers 9 configurations with in-game availability spanning 1972\u20131980. Individual variants retain their own years, power, speed, weight and capacity.",
   "tags": [
     "2"
   ],
@@ -644,7 +644,7 @@
       ]
     },
     "7": {
-      "rgb": "637d8a",
+      "rgb": "6395bb",
       "service": 0,
       "seams": [
         0.302,
@@ -788,7 +788,7 @@
       ]
     },
     "23": {
-      "rgb": "637d8a",
+      "rgb": "6395bb",
       "service": 0,
       "seams": [
         0.29,

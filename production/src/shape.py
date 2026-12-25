@@ -82,11 +82,18 @@ def dome(n,x,y,s,w,h,dr=1,flip=1,style='plain',slope=0,bow=.018):
 def wheel(d,a,r,track,width,face='hub',wheelidx=None,axle=0):
  group(wheelidx or ('tire3Shape' if axle else 'tire1Shape' if d==1 else 'tire2Shape'))
  def tire(t,rat,x):return d*(track+x*width),r+r*rat*sin(t),a+r*rat*cos(t)
- angles=seq(25,13,0,2*pi)
- profile=[(0,.49),(.26,.47),(.46,.37),(.61,.48),(.656,.45),(.76,.48),(.92,.46),(1,.35)] if not far else [(0,.48),(.83,.46),(1,.35)]
+ angles=seq(41,17,0,2*pi)
+ profile=[(0,.526),(.28,.51),(.386,.479),(.415,.454),(.45,.477),(.54,.436),(.575,.405),(.61,.464),(.64,.438),(.667,.421),(.752,.476),(.859,.493),(.936,.464),(.982,.389),(1,.326)] if not far else [(0,.48),(.83,.46),(1,.35)]
  patch(face,angles,range(len(profile)),lambda t,i:tire(t,*profile[i]),(d,0,0),lambda t,i:(.5+d*.498*profile[i][0]*cos(t),.5-.498*profile[i][0]*sin(t)))
  patch('tread',angles,S,lambda t,u:tire(t,1,.35-.70*u),lambda x:(x-[0,r,a])*[0,1,1],lambda t,u:(u,t/(2*pi)))
  patch('well',angles,S,lambda t,u:tire(t,u,-.35),(-d,0,0),lambda t,u:(.5+.47*u*cos(t),.5-.47*u*sin(t)))
+ if not far and face=='hub':
+  # Separate brightwork, hub ring and three-spoke embossed cap
+  def at(t,rho,lift):return d*(track+lift*width),r+rho*sin(t),a+rho*cos(t)
+  for rho,lift,rad in [(.606,.465,.0035),(.432,.488,.0045),(.237,.528,.0037)]:
+   pipe('chrome',[at(t,rho*r,lift)for t in lin(0,2*pi,33)],rad,(1,0,0),4)
+  for t in (pi/2,pi/2+2*pi/3,pi/2-2*pi/3):
+   tube('silver',at(t,0,.544),at(t,.234*r,.534),.004,6)
  group('body')
 def export(path,mat,L):
  items=[]
