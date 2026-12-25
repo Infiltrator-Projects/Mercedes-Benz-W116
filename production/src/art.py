@@ -177,22 +177,44 @@ def draw(index,control=False):
             for y in [132,138]:
                 box(0,y,w,.75,'25313a',0,.035,'paint')
         elif n=='lamps':
-            box(0,0,w,h,'141b1e',2,m='cut')
-            box(3,3,w-6,h-6,'nickel',2)
-            for a,b in [(5,56),(63,101)]:
-                box(a,5,b,h-10,'optic',4,m='lens')
-                box(a+3,8,b-6,h-16,'optic',7,.98,'lens')
-                disc(a+b*.5,h*.51,min(b*.41,h*.395),'bulb','lens')
-                box(a+1,5,b-2,h-10,'optic',1,.62,'lens')
-                box(a+1,6,b-2,h-12,'lens',3,.38,'lens')
-                box(a+6,h*.56,b-12,4,'f8ffff',2,.67,'lens')
-            for j in range(6,w-4,3):box(j,3,1,h-6,'dff6ff',0,.45,'lens')
-            for j in range(10,h-4,11):box(4,j,w-8,.8,'313d46',0,.38,'cut')
-            box(3,4,w-6,3,'f2f7ed',1,.78,'edge')
+            # Across both cars the UV origin is at the inner edge of the lamp.
+            # Fluting density changes over the broad inboard reflector.
+            ramp('reflector','27313b 828785 f3f2db 727a7f 414844 95978d f7f6ed e8e7db 818984 202928')
+            ramp('outerlamp','343b3d 5d625b 93998f b6b6a7 5f625a bcbca9 f0efdf a9af9f 343b3b')
+            box(0,0,w,h,'171c20',2,m='cut')
+            box(2,2,w-4,h-4,'nickel',3)
+            box(3,4,w-6,h-7,'outerlamp',2,m='lens')
+            def area(d,c,o):
+                emit(f'<path d="M{d}Z" fill="{ink(c,"lens")}" opacity="{o}"/>')
+            area('6 9 Q45 0 98 6 Q124 39 98 75 L9 75 Q0 33 6 9','reflector',1)
+            area('7 9 L26 12 13 42 9 69 Q2 46 7 9','eff4ee',.61)
+            area('15 44 Q45 34 110 41 L94 57 50 62 27 58','252d2f',.50)
+            area('19 47 L47 61 84 58 103 45 91 64 39 68','f8f8ec',.82)
+            area('32 65 L52 46 64 49 71 64','939992',.75)
+            line('98 6 Q125 39 98 75','272d2c',2,.9,'lens')
+            line('97 6 Q122 39 97 75','ffffef',1,.95,'edge')
+            disc(55,41,6,'bulb','lens')
+            disc(55,41,3,'54514b','lens')
+            for i in range(4,166,3):
+                end=74 if i>111 or i<24 else 36+5*sin(i*.07)
+                box(i,5,1.18,end-5,'182221',0,.36,'lens')
+                box(i+1.1,5,.91,end-5,'fcfff8',0,.61,'edge')
+                if end<73:
+                    box(i,end,.72,74-end,'20292a',0,.30,'lens')
+                    box(i+1,end,.98,74-end,'fcfff8',0,.36,'edge')
+            for i in range(25,105,7):
+                line(f'{i} 39 l4 10 -3 14','faf9ea',.86,.38,'lens')
+            box(3,4,w-6,1.5,'f9fbf8',0,.55,'edge')
+            box(4,72,w-8,2.5,'282f30',0,.56,'lens')
         elif n=='guard':
-            box(0,0,w,h,'amber')
-            for i in range(1,w,4):box(i,1,1,h-2,'842607',0,.34,'cut')
-            for j in range(2,h,7):box(0,j,w,1.3,'5d1e03',0,.51,'cut')
+            ramp('amberglass','7c2e08 c2560e fd9424 b94909 e96b0d ffab2a 973400 702000')
+            box(0,0,w,h,'amberglass',1,m='amber')
+            for i in range(1,w,3):
+                box(i,1,1,h-2,'692000',0,.46,'amber')
+                box(i+1,1,.65,h-2,'ffcc71',0,.6,'amber')
+            for j in (8,18,31,45,58):
+                box(0,j,w,1.6,'641b04',0,.63,'cut')
+                box(0,j+2,w,.95,'ffe4ac',0,.71,'edge')
         elif n in ('lampL','lampR'):
             box(0,0,w,h,'stop')
             box(0,0,.139*w,h,'optic',1,m='lens')

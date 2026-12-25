@@ -82,18 +82,28 @@ def dome(n,x,y,s,w,h,dr=1,flip=1,style='plain',slope=0,bow=.018):
 def wheel(d,a,r,track,width,face='hub',wheelidx=None,axle=0):
  group(wheelidx or ('tire3Shape' if axle else 'tire1Shape' if d==1 else 'tire2Shape'))
  def tire(t,rat,x):return d*(track+x*width),r+r*rat*sin(t),a+r*rat*cos(t)
- angles=seq(41,17,0,2*pi)
- profile=[(0,.526),(.28,.51),(.386,.479),(.415,.454),(.45,.477),(.54,.436),(.575,.405),(.61,.464),(.64,.438),(.667,.421),(.752,.476),(.859,.493),(.936,.464),(.982,.389),(1,.326)] if not far else [(0,.48),(.83,.46),(1,.35)]
+ angles=seq(65,19,0,2*pi)
+ profile=[(0,.563),(.20,.556),(.26,.543),(.30,.537),(.346,.535),(.363,.518),(.383,.472),(.399,.449),(.435,.438),(.45,.382),(.527,.334),(.552,.392),(.567,.428),(.578,.461),(.605,.463),(.621,.43),(.643,.417),(.689,.452),(.755,.487),(.81,.495),(.882,.482),(.938,.448),(.982,.376),(1,.312)] if not far else [(0,.51),(.83,.46),(1,.35)]
  patch(face,angles,range(len(profile)),lambda t,i:tire(t,*profile[i]),(d,0,0),lambda t,i:(.5+d*.498*profile[i][0]*cos(t),.5-.498*profile[i][0]*sin(t)))
- patch('tread',angles,S,lambda t,u:tire(t,1,.35-.70*u),lambda x:(x-[0,r,a])*[0,1,1],lambda t,u:(u,t/(2*pi)))
+ tread=[(.312,1),(.201,1),(.188,.987),(.17,.987),(.161,1),(.018,1),(.009,.987),(-.009,.987),(-.018,1),(-.161,1),(-.17,.987),(-.188,.987),(-.201,1),(-.312,1),(-.396,.97),(-.464,.88),(-.462,.736),(-.35,.55)] if not far else [(.35,1),(-.35,1)]
+ patch('tread',angles,range(len(tread)),lambda t,i:tire(t,tread[i][1],tread[i][0]),lambda x:(x-[0,r,a])*[0,1,1],lambda t,i:(i/(len(tread)-1),t/(2*pi)))
  patch('well',angles,S,lambda t,u:tire(t,u,-.35),(-d,0,0),lambda t,u:(.5+.47*u*cos(t),.5-.47*u*sin(t)))
  if not far and face=='hub':
   # Separate brightwork, hub ring and three-spoke embossed cap
   def at(t,rho,lift):return d*(track+lift*width),r+rho*sin(t),a+rho*cos(t)
-  for rho,lift,rad in [(.606,.465,.0035),(.432,.488,.0045),(.237,.528,.0037)]:
-   pipe('chrome',[at(t,rho*r,lift)for t in lin(0,2*pi,33)],rad,(1,0,0),4)
+  for rho,lift,rad in [(.599,.468,.0035),(.369,.519,.0045),(.161,.565,.0025)]:
+   pipe('chrome',[at(t,rho*r,lift)for t in lin(0,2*pi,49)],rad,(1,0,0),6)
+  # Stamped ventilation slots under a raised rolled lip.
+  for t in lin(0,pi*2,17)[:-1]:
+   def rib(u,v):
+    rho=.427+.138*v
+    return at(t+u*(.068+.052*(2*v-1)**4),r*rho,.432-.031*v+.016*(1-u*u))
+   patch('chrome',seq(5,3,-1,1),seq(6,3),rib,(d,0,0),lambda u,v:(.5+.47*u,v))
+   for side in (-1,1):
+    patch('sill',seq(6,3),S,lambda v,j:A(rib(side,v))-[d*.019*j,0,0],(d*.02,side*cos(t),-side*sin(t)))
+   patch('well',seq(6,3,-.121,.121),S,lambda u,v:at(t+pi/16+u,r*(.453+.077*v),.389-.035*v),(d,0,0),lambda u,v:(.5+u*3,v))
   for t in (pi/2,pi/2+2*pi/3,pi/2-2*pi/3):
-   tube('silver',at(t,0,.544),at(t,.234*r,.534),.004,6)
+   patch('silver',S,S,lambda u,v:at(t+(.38-.35*v)*(2*u-1),r*(.015+.146*v),.584-.016*v),(d,0,0))
  group('body')
 def export(path,mat,L):
  items=[]

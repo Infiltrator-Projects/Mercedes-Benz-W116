@@ -1,0 +1,69 @@
+{
+  "observations": [
+    {
+      "centre_px": [
+        409.77882068047336,
+        476.9582525059095
+      ],
+      "rim_px": 74.43533555243802,
+      "edge_support": 0.9895833333333334,
+      "rim_fraction": 0.6300000000000002,
+      "outer": {
+        "count": 16,
+        "phase": 0.19576589483711523,
+        "peak": 58.56700174483044,
+        "row": 16,
+        "support": 1.0,
+        "start": 0.72,
+        "end": 0.85
+      },
+      "centre": {
+        "count": 3,
+        "phase": 0.5105707749317759,
+        "peak": 34.728044489847555,
+        "row": 0,
+        "support": 1.0,
+        "radius": 0.24
+      }
+    },
+    {
+      "centre_px": [
+        1456.5117436882024,
+        477.9034631160992
+      ],
+      "rim_px": 74.43533555243802,
+      "edge_support": 0.9791666666666666,
+      "rim_fraction": 0.6300000000000002,
+      "outer": {
+        "count": 16,
+        "phase": 0.19383139601033725,
+        "peak": 54.122928227653915,
+        "row": 16,
+        "support": 1.0,
+        "start": 0.72,
+        "end": 0.84
+      },
+      "centre": {
+        "count": 3,
+        "phase": 0.5201239635103406,
+        "peak": 39.26552240890671,
+        "row": 0,
+        "support": 1.0,
+        "radius": 0.24
+      }
+    }
+  ],
+  "rim_fraction": 0.6300000000000002,
+  "apertures": 16,
+  "slot_band": [
+    0.72,
+    0.845
+  ],
+  "central_rays": 3,
+  "centre_ring": 0.24,
+  "grooves": 0,
+  "tread_pitch_mm": 33.80189711989297,
+  "overrides": [],
+  "manual_count": false,
+  "rebuilt": true
+}

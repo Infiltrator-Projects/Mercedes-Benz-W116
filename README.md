@@ -18,8 +18,8 @@ Production concluded in 1980, with **473,035 vehicles manufactured**. The W116 w
 
 ## Installation
 
-1. [Download 900000116.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W116/raw/refs/heads/main/production/900000116.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download the nine-car game pack](https://github.com/Infiltrator-Projects/Mercedes-Benz-W116/archive/refs/heads/game-900000116.zip).
+2. Open the ZIP and copy the **900000116** folder from inside the outer folder to `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000116/workshopconfig.ini`.
 
 ## Vehicles

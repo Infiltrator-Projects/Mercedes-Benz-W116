@@ -1,8 +1,8 @@
 from pathlib import Path as P
 import sys,numpy as np
-sys.path.insert(0,'src')
+sys.path.insert(0,str(P(__file__).resolve().parent.parent/'src'))
 import codec,shape,cabin
-d=P('pack');k='w116_280se_1972';output=P('scene');output.mkdir(exist_ok=True)
+d=P('.');k='w116_280se_1972';output=P('scene');output.mkdir(exist_ok=True)
 w=d/k/'main.nmf'
 faces={}
 for label,vs,u,i,m,n in codec.nmf(w.read_bytes()):
