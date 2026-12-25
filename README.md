@@ -4,6 +4,18 @@
 
 ![Mercedes-Benz W116](previewimage.png)
 
+## History
+
+Introduced in September 1972, the Mercedes-Benz W116 was the first generation of Mercedes-Benz luxury saloons to officially carry the S-Class designation. Replacing the W108 and W109 series, it established a new direction for the company's flagship vehicles, with particular emphasis on passenger safety, engineering refinement and long-distance comfort.
+
+The original range comprised the six-cylinder 280 S and 280 SE, alongside the V8-powered 350 SE. The arrival of the 450 SE and 450 SEL in 1973 expanded the range, with the long-wheelbase SEL models providing an additional 100 mm of rear passenger legroom.
+
+In May 1975, Mercedes-Benz introduced the **450 SEL 6.9**, the flagship of the W116 family and spiritual successor to the legendary 300 SEL 6.3. Powered by a 6,834 cc M100 V8 producing 210 kW and 550 Nm of torque, it featured self-levelling hydropneumatic suspension and could reach 225 km/h, making it one of the fastest production saloons of its era.
+
+The W116 also represented a significant advancement in automotive safety. Its protected fuel tank, reinforced passenger compartment and distinctive ribbed rear lights reflected Mercedes-Benz's growing emphasis on occupant protection. In 1978, the introduction of electronically controlled anti-lock braking, developed in partnership with Bosch, marked another important milestone in automotive engineering.
+
+Production concluded in 1980, with **473,035 vehicles manufactured**. The W116 was succeeded by the W126, continuing the development of the Mercedes-Benz S-Class into the following decade.
+
 ## Installation
 
 1. [Download 900000116.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W116/raw/refs/heads/main/production/900000116.zip).
