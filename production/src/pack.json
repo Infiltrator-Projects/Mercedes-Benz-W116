@@ -1,0 +1,800 @@
+{
+  "id": "900000116",
+  "repo": "Mercedes-Benz-W116",
+  "pack": "W116",
+  "series": 116,
+  "brand": "MB",
+  "mark": "W116",
+  "title": "Mercedes-Benz W116",
+  "note": "Mercedes-Benz W116 covers 9 configurations with in-game availability spanning 1972–1980. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W116 covers 9 configurations with in-game availability spanning 1972–1980. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 8,
+  "vehicles": {
+    "w116_280s": {
+      "name": "Mercedes-Benz 280 S (W116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 S (W116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 118",
+        "$MOVEMENT_EMPTY_WEIGHT 1.66",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1972 1975",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.38891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.38891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.33670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.33670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.40642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.40642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.43628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.43628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.42242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        48.72,
+        79.5,
+        130.14,
+        190.0
+      ],
+      "dimensions": {
+        "length": 4.96,
+        "height": 1.43,
+        "axle_z": [
+          1.558,
+          -1.307
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7926,
+          0.7706
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "w116_280se_1972": {
+      "name": "Mercedes-Benz 280 SE (W116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 SE (W116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 136",
+        "$MOVEMENT_EMPTY_WEIGHT 1.665",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1972 1980",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.38891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.38891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.33670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.33670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.40642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.40642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.43628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.43628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.42242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        51.28,
+        83.68,
+        136.99,
+        200.0
+      ],
+      "dimensions": {
+        "length": 4.96,
+        "height": 1.43,
+        "axle_z": [
+          1.558,
+          -1.307
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7926,
+          0.7706
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "w116_280se_1976": {
+      "name": "Mercedes-Benz 280 SE (W116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 SE (W116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 130",
+        "$MOVEMENT_EMPTY_WEIGHT 1.665",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1976 1978",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.38891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.38891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.33670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.33670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.40642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.40642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.43628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.43628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.42242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        50.0,
+        81.59,
+        133.57,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.96,
+        "height": 1.43,
+        "axle_z": [
+          1.558,
+          -1.307
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7926,
+          0.7706
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "w116_350se": {
+      "name": "Mercedes-Benz 350 SE (W116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 350 SE (W116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 205",
+        "$MOVEMENT_POWER_KW 147",
+        "$MOVEMENT_EMPTY_WEIGHT 1.725",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1972 1975",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.38891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.38891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.33670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.33670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.40642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.40642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.43628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.43628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.42242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 205,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gears": [
+        51.77,
+        87.61,
+        142.36,
+        205.0
+      ],
+      "dimensions": {
+        "length": 4.96,
+        "height": 1.43,
+        "axle_z": [
+          1.558,
+          -1.307
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7926,
+          0.7706
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "w116_450se": {
+      "name": "Mercedes-Benz 450 SE (W116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 450 SE (W116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 1.73",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1973 1980",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.38891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.38891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.33670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.33670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.40642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.40642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.43628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.43628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.42242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        90.91,
+        143.84,
+        210.0
+      ],
+      "dimensions": {
+        "length": 4.96,
+        "height": 1.43,
+        "axle_z": [
+          1.558,
+          -1.307
+        ],
+        "wheel_radius": 0.3232,
+        "track_half": [
+          0.7926,
+          0.7706
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "v116_280sel": {
+      "name": "Mercedes-Benz 280 SEL (V116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 SEL (V116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 136",
+        "$MOVEMENT_EMPTY_WEIGHT 1.7",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1974 1980",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.43891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.43891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.38670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.38670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.45642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.45642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.48628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.48628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.47242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "gears": [
+        51.28,
+        83.68,
+        136.99,
+        200.0
+      ],
+      "dimensions": {
+        "length": 5.06,
+        "height": 1.43,
+        "axle_z": [
+          1.608,
+          -1.357
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7868,
+          0.7622
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "v116_350sel": {
+      "name": "Mercedes-Benz 350 SEL (V116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 350 SEL (V116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 205",
+        "$MOVEMENT_POWER_KW 147",
+        "$MOVEMENT_EMPTY_WEIGHT 1.76",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1973 1975",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.43891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.43891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.38670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.38670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.45642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.45642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.48628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.48628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.47242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 205,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "gears": [
+        51.77,
+        87.61,
+        142.36,
+        205.0
+      ],
+      "dimensions": {
+        "length": 5.06,
+        "height": 1.43,
+        "axle_z": [
+          1.608,
+          -1.357
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7868,
+          0.7622
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "v116_450sel": {
+      "name": "Mercedes-Benz 450 SEL (V116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 450 SEL (V116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 1.825",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1973 1980",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.43891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.43891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.38670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.38670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.45642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.45642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.48628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.48628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.47242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "gears": [
+        90.91,
+        143.84,
+        210.0
+      ],
+      "dimensions": {
+        "length": 5.06,
+        "height": 1.43,
+        "axle_z": [
+          1.608,
+          -1.357
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7868,
+          0.7622
+        ],
+        "tyre_width": 0.2094
+      }
+    },
+    "v116_450sel6_9": {
+      "name": "Mercedes-Benz 450 SEL 6.9 (V116)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 450 SEL 6.9 (V116)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 210",
+        "$MOVEMENT_EMPTY_WEIGHT 1.935",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1975 1980",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.66591 0.69511 2.43891",
+        "$LIGHT_FORWARD 0.66591 0.69511 2.43891",
+        "$LIGHT_BLINKER -0.83448 0.69611 2.38670",
+        "$LIGHT_BLINKER 0.83448 0.69611 2.38670",
+        "$LIGHT_BACKWARD -0.59471 0.68019 -2.45642",
+        "$LIGHT_BACKWARD 0.59471 0.68019 -2.45642",
+        "$LIGHT_BLINKER -0.79993 0.68019 -2.48628",
+        "$LIGHT_BLINKER 0.79993 0.68019 -2.48628",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45860 0.23369 -2.47242",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 8,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "gears": [
+        97.4,
+        154.11,
+        225.0
+      ],
+      "dimensions": {
+        "length": 5.06,
+        "height": 1.43,
+        "axle_z": [
+          1.608,
+          -1.357
+        ],
+        "wheel_radius": 0.3311,
+        "track_half": [
+          0.7868,
+          0.7622
+        ],
+        "tyre_width": 0.2094
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "704533",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "1d2331",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "8ea49e",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "f1f3eb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "12": {
+      "rgb": "714250",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "13": {
+      "rgb": "423c35",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "14": {
+      "rgb": "a6b9cb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "15": {
+      "rgb": "5f7050",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "16": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "17": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "18": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "19": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "20": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "21": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "22": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "23": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    }
+  }
+}
