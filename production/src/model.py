@@ -15,7 +15,7 @@ series={
  201:(1.678,1.32,3.51,.577,.623,.161,.787,.883,.963,.585,.321),
  202:(1.720,1.30,3.60,.601,.684,.160,.779,.902,.954,.59,.302),
  210:(1.799,1.42,3.89,.693,.759,.165,.811,.934,.993,.655,.323)}
-def construct(k,v,level):
+def base_shape(k,v,level):
  f=P['series'];W,B,C,rake,fall,tuck,nose,cowl,deck,gw,gh=series[f]
  m=v['dimensions'];L=m['length'];H=m['height'];A,Z=[L/2-z for z in m['axle_z']]
  year=int(next(t.split()[1] for t in v['script'] if t.startswith('$AVAILABLE ')))
@@ -39,3 +39,7 @@ def construct(k,v,level):
   gw=gw,gh=gh,lamps=lamps,exhaust=exhaust,beacons=mirrors,sport=sport,late=late,amb=amb)
  return assemble(p,level=='lod1')
 def fittings_ini(k,v):return []
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
